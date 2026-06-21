@@ -1,0 +1,8 @@
+sim_build/
+__pycache__/
+*.pyc
+*.vcd
+*.fst
+*.vvp
+results.xml
+dump.*
